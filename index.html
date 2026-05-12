@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS MOCK PLATFORM</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HOME PAGE -->
+
+    <div id="home-page">
+
+        <h1>IELTS MOCK PLATFORM</h1>
+
+        <div class="skills">
+
+            <div class="skill-box" onclick="openReading()">
+                READING
+            </div>
+
+            <div class="skill-box">
+                LISTENING
+            </div>
+
+            <div class="skill-box">
+                WRITING
+            </div>
+
+            <div class="skill-box">
+                SPEAKING
+            </div>
+
+        </div>
+
+        <img src="images/teacher.png" class="teacher-img">
+
+    </div>
+
+
+
+    <!-- READING PAGE -->
+
+    <div id="reading-page">
+
+        <h1>IELTS READING TEST</h1>
+
+        <h2>Part 1</h2>
+
+        <div class="reading-box">
+
+<p>
+<b>Read the text. Fill in each gap with ONE word.</b>
+
+<br><br>
+
+<b>Plastics in the ocean?</b>
+
+<br><br>
+
+Have you ever noticed
+
+<label>1.</label>
+<input type="text" id="q1">
+
+littering the streets?
+
+They’ve become a part of day-to-day life,
+but where do they end up?
+
+It’s estimated that around 1.5 billion facemasks
+entered the oceans in 2020!
+
+And it’s not just masks.
+
+During the COVID-19 pandemic,
+we have made a lot more plastic for different uses.
+
+We wanted to find out how much
+
+<label>2.</label>
+<input type="text" id="q2">
+
+plastic waste there is due to the
+
+<label>3.</label>
+<input type="text" id="q3">
+
+.
+
+We also wanted to find out how much enters
+the ocean, and where it eventually ends up.
+
+We used data from lots of different sources
+to work out how much extra plastic has been made
+for the pandemic.
+
+We then used scientific models to work out
+how much of this plastic ended up in rivers
+and then the ocean.
+
+We found out that over 8 million
+
+<label>4.</label>
+<input type="text" id="q4">
+
+of extra plastic
+
+<label>5.</label>
+<input type="text" id="q5">
+
+has been made globally due to the pandemic.
+
+Over 25,000 tons of this has
+
+<label>6.</label>
+<input type="text" id="q6">
+
+the ocean, where it can harm marine wildlife.
+
+</p>
+
+        </div>
+
+        <button onclick="checkAnswers()" id="submit-btn">
+            Submit Answers
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
